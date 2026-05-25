@@ -1,0 +1,9 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/">
+        <file alias="main.qml">../qml/main.qml</file>
+        <file alias="components/qmldir">../qml/components/qmldir</file>
+        <file alias="components/CalcButton.qml">../qml/components/CalcButton.qml</file>
+        <file alias="components/Display.qml">../qml/components/Display.qml</file>
+    </qresource>
+</RCC>
